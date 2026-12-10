@@ -1,2 +1,2 @@
-model = "test
+model = "test"
 puts model
