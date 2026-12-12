@@ -1,8 +1,0 @@
-model :: String
-model = "test"
-
-main :: IO ()
-main = do
-    putStrLn model
-
-    
