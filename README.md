@@ -1,80 +1,108 @@
 
-# Welcome to TEST lenguage models
+# _models
 
-> Documentation for model tests, data validation, and integrity standards.
+> A collection of programming language experiments, syntax studies, and fundamental code implementations.
 
 ## About
 
-This section provides an overview of the application's models, focusing on their structure, testing procedures, and validation rules.
+`_models` is a repository dedicated to exploring different programming languages through small, independent code examples.
 
-The goal is to ensure consistency, reliability, and data integrity across the application.
+Each file represents a minimal implementation designed to experiment with language syntax, fundamental structures, variable declarations, functions, and execution patterns.
 
-## Table of Contents
+The goal is to build familiarity with different programming paradigms, understand language-specific conventions, and observe how similar instructions are expressed across different ecosystems.
 
-- [Overview](#overview)
-- [Tests](#tests)
-- [Validations](#validations)
-- [Testing Guidelines](#testing-guidelines)
-- [Expected Results](#expected-results)
+## Languages
 
-## Overview
+The repository currently includes experiments in the following languages:
 
-Models define how application data is structured, stored, validated, and managed.
-
-Each model should follow consistent standards to ensure maintainability and predictable behavior.
-
-## Tests
-
-Tests verify that models behave as expected under different conditions.
-
-The following scenarios should be covered:
-
-- **Structure:** Verify model attributes and relationships.
-- **Creation:** Ensure valid records can be created.
-- **Retrieval:** Confirm stored data can be accessed correctly.
-- **Updates:** Verify data modifications and consistency.
-- **Deletion:** Ensure records can be removed appropriately.
-- **Edge Cases:** Test unexpected and boundary-value inputs.
-
-## Validations
-
-Validation rules ensure that incoming data meets the requirements defined by each model.
-
-| Validation | Description |
+| Language | File |
 |---|---|
-| Required fields | Prevent empty or missing values. |
-| Data types | Ensure values match expected types. |
-| Length constraints | Define minimum and maximum lengths. |
-| Numeric constraints | Validate acceptable numeric ranges. |
-| Uniqueness | Prevent duplicate values where required. |
-| Relationships | Ensure references point to valid records. |
+| C | `test.c` |
+| Elixir | `test.exs` |
+| Go | `test.go` |
+| Haskell | `test.hs` |
+| JavaScript | `test.js` |
+| Lua | `test.lua` |
+| Python | `test.py` |
+| Ruby | `test.rb` |
+| TypeScript | `test.ts` |
+| Zig | `test.zig` |
 
-## Testing Guidelines
+## Repository Structure
 
-When creating or modifying a model:
+```text
+_models/
+├── README.md
+├── test.c
+├── test.exs
+├── test.go
+├── test.hs
+├── test.js
+├── test.lua
+├── test.py
+├── test.rb
+├── test.ts
+└── test.zig
+```
 
-1. Test valid data scenarios.
-2. Test invalid and incomplete inputs.
-3. Verify validation error messages.
-4. Check database constraints and relationships.
-5. Test edge cases and boundary conditions.
-6. Ensure existing functionality remains unaffected.
+Each source file is independent and focuses on a specific language experiment.
 
-## Expected Results
+## Objectives
 
-A model is considered properly tested and validated when:
+- **Syntax Exploration:** Understand language-specific syntax and conventions.
+- **Fundamentals:** Practice variables, data types, functions, and basic operations.
+- **Cross-Language Comparison:** Implement similar instructions using different languages.
+- **Programming Paradigms:** Explore procedural, functional, and object-oriented approaches.
+- **Continuous Learning:** Expand the collection as new languages and concepts are explored.
 
-- [ ] All test cases pass successfully.
-- [ ] Invalid data is rejected.
-- [ ] Valid data is processed correctly.
-- [ ] Data integrity is maintained.
-- [ ] Validation errors are handled appropriately.
-- [ ] No unexpected behavior occurs.
+## Running the Examples
+
+Each experiment can be executed using its respective compiler or interpreter.
+
+| Language | Execution |
+|---|---|
+| C | `gcc test.c -o test && ./test` |
+| Go | `go run test.go` |
+| Elixir | `elixir test.exs` |
+| Haskell | `runghc test.hs` |
+| JavaScript | `node test.js` |
+| Lua | `lua test.lua` |
+| Python | `python test.py` |
+| Ruby | `ruby test.rb` |
+| TypeScript | `npx tsx test.ts` |
+| Zig | `zig run test.zig` |
+
+**Requirements:** Each language must have its corresponding compiler, runtime, or execution environment installed.
+
+## Development Approach
+
+Experiments follow a simple approach:
+
+1. Select a programming language or concept.
+2. Implement a minimal example.
+3. Verify syntax and execution.
+4. Explore alternative implementations.
+5. Document relevant observations when necessary.
+
+The repository prioritizes simplicity, readability, and experimentation over application complexity.
+
+## Scope
+
+This repository is an educational and experimental collection.
+
+The examples are not intended to represent production-ready applications, complete software architectures, or comprehensive language documentation.
 
 ## Contributing
 
-When introducing new models or modifying existing ones, ensure that the corresponding tests and validation rules are updated.
+New experiments and language implementations are welcome.
+
+When adding a new example:
+
+- Keep implementations independent.
+- Follow the language's conventions.
+- Prefer readable and minimal code.
+- Ensure examples can be executed in their respective environments.
 
 ---
 
-**Last updated:** December 2026
+<sub>Personal programming laboratory · Continuously evolving.</sub>
