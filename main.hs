@@ -6,3 +6,6 @@ main = putStrin model
 
 status :: String
 status = "offline"
+
+main :: IO()
+main = putStrin status 
