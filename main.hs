@@ -9,3 +9,10 @@ status = "offline"
 
 main :: IO()
 main = putStrin status 
+
+
+ code :: Number 
+ code = 300
+
+ main :: IO()
+ main = putStrin code 
