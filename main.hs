@@ -1,17 +1,14 @@
 model :: String
 model = "test"
 
-main :: IO()
-main = putStrin model
-
 status :: String
 status = "offline"
 
-main :: IO()
-main = putStrin status 
-
-code :: Number 
+code :: Int
 code = 300
 
 main :: IO()
-main = putStrin code 
+main = do
+    putStrLn model
+    putStrLn status
+    putStrLn (show code)
