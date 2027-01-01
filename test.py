@@ -1,7 +1,6 @@
 model = "test",
 print(model)
 
-
 status = "sucess"
 print(status)
 
